@@ -1,0 +1,3 @@
+CREATE DATABASE digital_library;
+GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'root';
+FLUSH PRIVILEGES;
